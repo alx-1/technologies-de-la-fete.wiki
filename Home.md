@@ -1,6 +1,10 @@
 # Technologies de la fête 
 Faire ensemble est mieux
 
+Based on the ESP32 Ableton Link port by Mathias Bredholt https://github.com/mathiasbredholt/link-esp
+
+LEDS driver from https://github.com/limitz/esp-apa102
+
 ## Client : 
 Ableton Link enabled ESP32 modular sequencer that sends midi data to the server. 16 steps, up to 4 bars, choose midi note and channel, mute, reset. Hold the pad to select the corresponding function
 
@@ -17,8 +21,6 @@ Ableton Link enabled ESP32 midi clock and midi data server that connects to your
 
 ![Ableton Link midi clock and note server](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_server.jpeg)
 
-Based on the ESP32 Ableton Link port by Mathias Bredholt https://github.com/mathiasbredholt/link-esp
-LEDS driver from https://github.com/limitz/esp-apa102
 
 ### TODO : 
 
