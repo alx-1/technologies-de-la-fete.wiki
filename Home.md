@@ -1,4 +1,4 @@
-# Technologies de la fête - making music together.
+# Technologies de la fête - parce faire les choses ensemble est amusant et politique.
 
 ## Client : 
 Ableton Link enabled ESP32 modular sequencer that sends midi data to the server. 16 steps, up to 4 bars, choose midi note and channel, mute, reset. Hold the pad to select the corresponding function
