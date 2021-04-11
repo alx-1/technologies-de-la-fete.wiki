@@ -24,6 +24,8 @@ Ableton Link enabled ESP32 midi clock and midi data server that connects to your
 
 ### TODO : 
 
+* Handling 8 arrays
+* Review of options routine, makes sequencers lose a step.
 * Better integration of the LEDs, currently off a step and LED[0] flickers, LEDs 4 and 5 linked. 
 * Better UI for the buttons, currently selecting the options also adds a midi note
 * Cleaning and organizing the code, it's a flat file.
