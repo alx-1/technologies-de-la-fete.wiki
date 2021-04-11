@@ -8,4 +8,6 @@ Ableton Link enabled ESP32 midi clock and midi data server that connects to your
 
 ![Wireless sequencer Ableton Link client](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_11_04_2021_TOUCH_UI%20v1.png)
 
+![link_tdlf_client_assembled](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/link_tdlf_client_assembly.png)
+
 ![Ableton Link midi clock and note server](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_server.jpeg)
