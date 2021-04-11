@@ -8,7 +8,7 @@ Ableton Link enabled ESP32 midi clock and data server that connects to your modu
 Client : 16 steps, up to 4 bars, choose midi note and channel, mute, reset
 
 ![Wireless sequencer Ableton Link client](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_11_04_2021_TOUCH_UI%20v1.png)
-### Hold the corresponding pad to select 
+Hold the pad to select the corresponding function
 
 Server : Sends midi note info as well as midi clock, BPM and step indicator
 ![Ableton Link midi clock and note server](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_server.jpeg)
