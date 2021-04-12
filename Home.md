@@ -3,7 +3,7 @@ Faire ensemble est mieux
 
 Based on the ESP32 Ableton Link port by Mathias Bredholt https://github.com/mathiasbredholt/link-esp
 
-LEDS driver from https://github.com/limitz/esp-apa102
+LEDS driver from https://github.com/leonyuhanov/ESP32APA102Driver (thank you!)
 
 ## Client : 
 Ableton Link enabled ESP32 modular sequencer that sends midi data to the server. 16 steps, up to 4 bars, choose midi note and channel, mute, reset. Hold the pad to select the corresponding function
@@ -25,8 +25,9 @@ Ableton Link enabled ESP32 midi clock and midi data server that connects to your
 ### TODO : 
 
 * Handling 8 arrays
-* Review of options routine, makes sequencers lose a step.
-* Better integration of the LEDs, currently off a step and LED[0] flickers, LEDs 4 and 5 linked. 
+* Review of options routine, it makes sequencers lose a step.
+* (almost there) Better integration of the LEDs, currently off a step 
+* (done) LED[0] flickers, LEDs 4 and 5 linked. 
 * Better UI for the buttons, currently selecting the options also adds a midi note
 * Cleaning and organizing the code, it's a flat file.
 * Making sure the WiFi discovery routine works
