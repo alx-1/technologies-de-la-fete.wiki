@@ -24,17 +24,18 @@ Ableton Link enabled ESP32 midi clock and midi data server that connects to your
 
 ### TODO : 
 
-* Handling 8 arrays
-* Review of options routine, it makes sequencers lose a step.
-* (almost there) Better integration of the LEDs, currently off a step 
-* (done) LED[0] flickers, LEDs 4 and 5 linked. 
-* Better UI for the buttons, currently selecting the options also adds a midi note
+* (almost done) Better UI for the buttons, currently selecting the options also adds a midi note
 * Cleaning and organizing the code, it's a flat file.
 * Making sure the WiFi discovery routine works
 * Idem for the broadcast routine from the client at the start
 * Solve the LEDinDicator() declaration
 * Since this is socket based, a phone version of the client would enable others to join the jam
 * Make music and more technologies de la fête
+
+* (done) Handling 8 arrays
+* (done) Review of options routine, it makes sequencers lose a step.
+* (done) Better integration of the LEDs, currently off a step 
+* (done) LED[0] flickers, LEDs 4 and 5 linked. 
 
 
 
