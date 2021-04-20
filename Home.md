@@ -29,12 +29,13 @@ Press and hold to select different functions : note number, bar length, midi cha
 
 * (almost done) Better UI for the buttons, currently selecting the options also adds a midi note
 * Cleaning and organizing the code, it's a flat file.
-* Making sure the WiFi discovery routine works
-* Idem for the broadcast routine from the client at the start
-* Solve the LEDinDicator() declaration
 * Since this is socket based, a phone version of the client would enable others to join the jam
 * Make music and more technologies de la fête
 
+* (done) Solve the LEDinDicator() declaration
+* (done) SmartConfig with ESPTouch app
+* (done) Broadcast routine from the client at the start
+* (done) Making sure the WiFi discovery routine works
 * (done) Handling 8 arrays
 * (done) Review of options routine, it makes sequencers lose a step.
 * (done) Better integration of the LEDs, currently off a step 
