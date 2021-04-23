@@ -30,13 +30,13 @@ Press and hold to select different functions : note number, bar length, midi cha
 
 * (almost done) Better UI for the buttons, currently selecting the options also adds a midi note
 * Save the sequences for further recall and retrieval (possibly other selectors on the tdlf server interface)
-* Investigate why, play sometimes stops when a new sequencer connects or sends.  Restarts once a sequence is sent anew. 
 * Test the lead base array and corresponding notes.
 * On the tdlf server, show the number of clients connected.
 * Cleaning and organizing the code, it's a flat file.
 * Since this is socket based, a phone version of the client would enable others to join the jam
 * Make music and more technologies de la fête
 
+* (done) Investigate why, play sometimes stops when a new sequencer connects or sends.  Restarts once a sequence is sent anew. (It's the midi channel that changes, need to fix functions entry)
 * (done) Solve the LEDinDicator() declaration
 * (done) SmartConfig with ESPTouch app
 * (done) Broadcast routine from the client at the start
