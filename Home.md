@@ -15,13 +15,12 @@ Ableton Link enabled ESP32 midi clock and midi data server that connects to your
 [Playing together](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/link_tdlf_demo.mp4)
 [On Youtube]  (https://youtu.be/PumZxMrdcCg)
 
-![Node Ableton Link Javascript client to join the jam with phones](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_js_client.png)
+[![Node Ableton Link Javascript client to join the jam with phones](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_js_client.png)]https://youtu.be/1P0QprrkzFk
 
 ![Wireless sequencer Ableton Link client](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf.gif)
 Press and hold to select different functions : note number, bar length, midi channel, mute or reset.
 
-![link_tdlf_client_assembled(https://github.com/alx-1/technologies-de-la-fete/blob/master/images/link_tdlf_client_assembly.png)]https://youtu.be/1P0QprrkzFk
-
+![link_tdlf_client_assembled](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/link_tdlf_client_assembly.png)
 ![Ableton Link midi clock and note server](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_server.jpeg)
 
 
