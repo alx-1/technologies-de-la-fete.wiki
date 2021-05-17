@@ -20,10 +20,7 @@ Ableton Link enabled ESP32 midi clock and midi data server that connects to your
 ![Wireless sequencer Ableton Link client](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf.gif)
 Press and hold to select different functions : note number, bar length, midi channel, mute or reset.
 
-![Wireless sequencer Ableton Link client](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_11_04_2021_TOUCH_UI%20v5.png)
-
-![link_tdlf_client_assembled](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/link_tdlf_client_assembly.png)
-
+![link_tdlf_client_assembled(https://github.com/alx-1/technologies-de-la-fete/blob/master/images/link_tdlf_client_assembly.png)]https://youtu.be/1P0QprrkzFk
 
 ![Ableton Link midi clock and note server](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_server.jpeg)
 
@@ -31,13 +28,13 @@ Press and hold to select different functions : note number, bar length, midi cha
 ### TODO : 
 
 * (almost done) Better UI for the buttons, implement short touch vs long touch as currently selecting the options also adds a midi note
-* Save the sequences for further recall and retrieval (possibly other selectors on the tdlf server interface)
+* (almost done) Save the sequences for further recall and retrieval (possibly other selectors on the tdlf server interface)
 * Test the lead base array and corresponding notes.
 * On the tdlf server, show the number of clients connected.
 * Cleaning and organizing the code, it's a flat file.
-* Since this is socket based, a phone version of the client would enable others to join the jam
 * Make music and more technologies de la fête
 
+* (done) Since this is socket based, a phone version of the client would enable others to join the jam
 * (done) Investigate why, play sometimes stops when a new sequencer connects or sends.  Restarts once a sequence is sent anew. (It's the midi channel that changes, need to fix functions entry)
 * (done) Solve the LEDinDicator() declaration
 * (done) SmartConfig with ESPTouch app
