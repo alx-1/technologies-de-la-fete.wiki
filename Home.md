@@ -6,7 +6,7 @@ Based on the ESP32 Ableton Link port by Mathias Bredholt https://github.com/math
 LEDS driver from https://github.com/leonyuhanov/ESP32APA102Driver (thank you!)
 
 ## Client : 
-Ableton Link enabled ESP32 modular sequencer that sends midi data to the server. 16 steps, up to 4 bars, choose midi note and channel, mute, reset. Hold the pad to select the corresponding function
+Ableton Link enabled ESP32 modular sequencer that sends midi data to the server. 16 steps, up to 4 bars, choose midi note, bar, channel, note duration, mute and reset. Hold the pad to select the corresponding function
 
 ## Server : 
 Ableton Link enabled ESP32 midi clock and midi data server that connects to your modular or midi instruments.  Sends midi note info as well as midi clock, BPM and step indicator.
@@ -18,7 +18,7 @@ Ableton Link enabled ESP32 midi clock and midi data server that connects to your
 [![Node Ableton Link Javascript client to join the jam with phones](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_js_client.png)](https://youtu.be/1P0QprrkzFk)
 
 ![Wireless sequencer Ableton Link client](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf.gif)
-Press and hold to select different functions : note number, bar length, midi channel, mute or reset.
+Press and hold to select different functions : note number, bar length, midi channel, note duration, mute or reset.
 
 ![link_tdlf_client_assembled](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/link_tdlf_client_assembly.png)
 ![Ableton Link midi clock and note server](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_server.jpeg)
