@@ -26,13 +26,13 @@ Press and hold to select different functions : note number, bar length, midi cha
 
 ### TODO : 
 
-* (almost done) Better UI for the buttons, implement short touch vs long touch as currently selecting the options also adds a midi note
 * (almost done) Save the sequences for further recall and retrieval (possibly other selectors on the tdlf server interface)
-* Test the lead base array and corresponding notes.
 * On the tdlf server, show the number of clients connected.
 * Cleaning and organizing the code, it's a flat file.
 * Make music and more technologies de la fête
 
+* (done) Test the lead base array and corresponding notes.
+* (done) Better UI for the buttons, implement short touch vs long touch as currently selecting the options also adds a midi note
 * (done) Since this is socket based, a phone version of the client would enable others to join the jam
 * (done) Investigate why, play sometimes stops when a new sequencer connects or sends.  Restarts once a sequence is sent anew. (It's the midi channel that changes, need to fix functions entry)
 * (done) Solve the LEDinDicator() declaration
