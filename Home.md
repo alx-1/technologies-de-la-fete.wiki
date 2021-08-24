@@ -27,7 +27,7 @@ Press and hold to select different functions : note number, bar length, midi cha
 ### TODO : 
 
 * (almost done) Save the sequences for further recall and retrieval (possibly other selectors on the tdlf server interface)
-* On the tdlf server, show the number of clients connected.
+* (almost done) On the tdlf server, show the number of clients connected.
 * Cleaning and organizing the code, it's a flat file.
 * Make music and more technologies de la fête
 
