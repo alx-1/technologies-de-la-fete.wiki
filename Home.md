@@ -21,7 +21,7 @@ Ableton Link enabled ESP32 midi clock and midi data server that connects to your
 Press and hold to select different functions : note number, bar length, midi channel, note duration, mute or reset.
 
 ![link_tdlf_client_assembled](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/link_tdlf_client_assembly.png)
-![Ableton Link midi clock and note server](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_server.jpeg)
+<img src="https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_server.jpeg" width="414">
 
 
 ### TODO : 
