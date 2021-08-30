@@ -26,6 +26,8 @@ Press and hold to select different functions : note number, bar length, midi cha
 
 ### TODO : 
 
+* Add user feedback when sequences are loaded or saved
+* Consider using the arduino midi library
 * (almost done) Save the sequences for further recall and retrieval (possibly other selectors on the tdlf server interface)
 * Cleaning and organizing the code, it's a flat file.
 * Make music and more technologies de la fête
