@@ -26,12 +26,12 @@ Press and hold to select different functions : note number, bar length, midi cha
 
 ### TODO : 
 
-* Add user feedback when sequences are loaded or saved
-* Consider using the arduino midi library
+* Consider using the arduino midi library -> https://github.com/FortySevenEffects/arduino_midi_library
 * (almost done) Save the sequences for further recall and retrieval (possibly other selectors on the tdlf server interface)
 * Cleaning and organizing the code, it's a flat file.
 * Make music and more technologies de la fête
 
+* (done) Add user feedback when sequences are loaded or saved
 * (done) On the tdlf server, show the number of clients connected.
 * (done) Test the lead base array and corresponding notes.
 * (done) Better UI for the buttons, implement short touch vs long touch as currently selecting the options also adds a midi note
