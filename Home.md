@@ -7,10 +7,8 @@ LEDS driver from https://github.com/leonyuhanov/ESP32APA102Driver (thank you!)
 
 ## Connecting the "Technologies de la fête" to your wireless network : 
 1. Get [EST-Touch](https://www.espressif.com/en/products/software/esp-touch/resources) for Android or iOS 
-2. Connect your phone to your network, turn on the tdlf, open the app and enter the SSID password [ESPTOUCH SCREEN](ESP TOUCH APP SCREEN](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/ESPTOUCH.PNG)
-
-![ESP TOUCH APP SCREEN](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/ESPTOUCH.PNG)
-3. Restart the tdlf, a 'LINK!' message will appear during the boot sequence 
+2. Connect your phone to your network, turn on the tdlf, open the app and enter the SSID password [ESPTOUCH SCREEN](ESP TOUCH APP SCREEN](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/ESPTOUCH.PNG) (press confirm)
+3. Restart the tdlf, a 'LINK!' message will appear during the boot sequence when connected 
 
 ## Client : 
 Ableton Link enabled ESP32 modular sequencer that sends midi data to the server. 16 steps, up to 4 bars, choose midi note, bar, channel, note duration, mute and reset. Hold the pad to select the corresponding function
