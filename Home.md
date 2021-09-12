@@ -27,7 +27,7 @@ Ableton Link enabled ESP32 modular sequencer that sends midi data to the server.
 ![Wireless sequencer Ableton Link client](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf.gif)
 Press and hold to select different functions : note number, bar length, midi channel, note duration, mute or reset.
 
-#![link_tdlf_client_assembled](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/link_tdlf_client_assembly.png)
+# Node Ableton Link Sequencer![link_tdlf_client_assembled](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/link_tdlf_client_assembly.png)
 
 # Node Ableton Link Javascript client to join the jam with phones [![Node Ableton Link Javascript client to join the jam with phones](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_js_client.png)](https://youtu.be/1P0QprrkzFk)
 
