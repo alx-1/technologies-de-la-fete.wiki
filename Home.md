@@ -10,11 +10,13 @@ LEDS driver from https://github.com/leonyuhanov/ESP32APA102Driver (thank you!)
 2. Connect your phone to your network, turn on the tdlf, open the app and enter the SSID password [ESPTOUCH SCREEN](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/ESPTOUCH.PNG) (press confirm)
 3. Restart the tdlf, a 'LINK!' message will appear during the boot sequence when connected 
 
-## Client : 
-Ableton Link enabled ESP32 modular sequencer that sends midi data to the server. 16 steps, up to 4 bars, choose midi note, bar, channel, note duration, mute and reset. Hold the pad to select the corresponding function
 
 ## Server : 
 Ableton Link enabled ESP32 midi clock and midi data server that connects to your modular or midi instruments.  Sends midi note info as well as midi clock, BPM and step indicator.
+<img src="https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_server.jpeg" width="414">
+
+## Client : 
+Ableton Link enabled ESP32 modular sequencer that sends midi data to the server. 16 steps, up to 4 bars, choose midi note, bar, channel, note duration, mute and reset. Hold the pad to select the corresponding function
 
 [Short video demo ](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/link_tdlf_client.mp4)
 [Playing together](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/link_tdlf_demo.mp4)
@@ -26,8 +28,6 @@ Ableton Link enabled ESP32 midi clock and midi data server that connects to your
 Press and hold to select different functions : note number, bar length, midi channel, note duration, mute or reset.
 
 ![link_tdlf_client_assembled](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/link_tdlf_client_assembly.png)
-<img src="https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_server.jpeg" width="414">
-
 
 ### TODO : 
 
