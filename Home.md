@@ -1,5 +1,6 @@
-# Technologies de la fête 
-Faire ensemble est mieux
+# Technologies de la fête _Faire ensemble est mieux_
+
+## LF : Beta testers, send me a message and I'll send you a unit.
 
 Based on the ESP32 Ableton Link port by Mathias Bredholt https://github.com/mathiasbredholt/link-esp
 
