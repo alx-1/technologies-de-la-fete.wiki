@@ -38,7 +38,7 @@ Press and hold to select different functions : note number, bar length, midi cha
 
 ### TODO : 
 
-* Add a send of the mtmss[] array to a node-AbletonLink server in order
+* Add a send of the mtmss[] array to a node-AbletonLink server 
 * Establish a connection between the node-AbletonLink server and Freeliner (for a video mapping of the sequences)
 * Add an expressive sensor interface able to send continuous 'CC' data in order to control envelopes
 * Add a CV clock out and modifiy the midi input to adopt a 1/8" stereo input (in line with a modular system) (Adding opto isolators + diodes for protection of the ESP32
