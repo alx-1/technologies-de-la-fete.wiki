@@ -38,6 +38,12 @@ Press and hold to select different functions : note number, bar length, midi cha
 
 ### TODO : 
 
+* Add a send of the mtmss[] array to a node-AbletonLink server in order
+* Establish a connection between the node-AbletonLink server and Freeliner (for a video mapping of the sequences)
+* Add an expressive sensor interface able to send continuous 'CC' data in order to control envelopes
+* Add a CV clock out and modifiy the midi input to adopt a 1/8" stereo input (in line with a modular system) (Adding opto isolators + diodes for protection of the ESP32
+* Adopt a more standard 10 pin modular power connection (adding a voltage regulator to obtain our 5v from the rack)
+
 * Export the mtmss[] array to a webpage for safekeeping
 * Consider using the Arduino midi library -> https://github.com/FortySevenEffects/arduino_midi_library
 * Cleaning and organizing the code, it's a flat file.
