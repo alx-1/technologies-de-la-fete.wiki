@@ -16,8 +16,10 @@ LEDS driver from https://github.com/leonyuhanov/ESP32APA102Driver (thank you!)
 
 ## Server : 
 Ableton Link enabled ESP32 midi clock and midi data server that connects to your modular or midi instruments. As stand-alone can act as an Ableton Link midi clock start/stop module.
+
+3 CV Outputs ! Hardware works, code needs to be implemented. Help more than welcome! 
  
-Sends midi note info (saves and recalls sequences) as well as midi clock, BPM and step indicator.
+Sends midi note info, and CC messages (saves and recalls sequences) as well as midi clock, BPM and step indicator. TRS format.
 
 <img src="https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_server.jpeg" width="414">
 
