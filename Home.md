@@ -22,6 +22,7 @@ Ableton Link enabled ESP32 midi clock and midi data server that connects to your
 Sends midi note info, and CC messages (saves and recalls sequences) as well as midi clock, BPM and step indicator. TRS format.
 
 <img src="https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_server.jpeg" width="414">
+![Now with CV out !](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_server_CV.jpeg)
 
 ## Client : 
 Ableton Link enabled ESP32 modular sequencer that sends midi data to the server. 16 steps, up to 4 bars, choose midi note, bar, channel, note duration, mute and reset. Hold the pad to select the corresponding function.
