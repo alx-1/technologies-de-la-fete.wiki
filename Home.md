@@ -11,7 +11,7 @@ LEDS driver from https://github.com/leonyuhanov/ESP32APA102Driver (thank you!)
 ## Connecting the "Technologies de la fête" to your wireless network : 
 1. Get [ESP-Touch](https://www.espressif.com/en/products/software/esp-touch/resources) for Android or iOS 
 2. Connect your phone to your network, turn on the tdlf, open the app and enter the SSID password [ESPTOUCH SCREEN](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/ESPTOUCH.PNG) (press confirm)
-3. Restart the tdlf, a 'LINK!' message will appear during the boot sequence when connected 
+3. Restart the tdlf, a 'LINK!' message will appear briefly along with the IP address during the boot sequence when connected 
 
 
 ## Server : 
@@ -42,6 +42,7 @@ Press and hold to select different functions : note number, bar length, midi cha
 
 ### TODO : 
 
+* Update esp-idf to version 4.3.1 and Link 3.0.3
 * Add a send of the mtmss[] array to a node-AbletonLink server 
 * Establish a connection between the node-AbletonLink server and Freeliner (for a video mapping of the sequences)
 * Add an expressive sensor interface able to send continuous 'CC' data in order to control envelopes
