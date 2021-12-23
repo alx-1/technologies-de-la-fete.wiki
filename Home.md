@@ -43,17 +43,17 @@ Press and hold to select different functions : note number, bar length, midi cha
 ### TODO : 
 
 * Update esp-idf to version 4.3.1 and Link 3.0.3
+* Add the code to send out Gates and triggers to the CV outputs
 * Add a send of the mtmss[] array to a node-AbletonLink server 
 * Establish a connection between the node-AbletonLink server and Freeliner (for a video mapping of the sequences)
-* Add an expressive sensor interface able to send continuous 'CC' data in order to control envelopes
-* Add a CV clock out and modifiy the midi input to adopt a 1/8" stereo input (in line with a modular system) (Adding opto isolators + diodes for protection of the ESP32
-* Adopt a more standard 10 pin modular power connection (adding a voltage regulator to obtain our 5v from the rack)
-
 * Export the mtmss[] array to a webpage for safekeeping
 * Consider using the Arduino midi library -> https://github.com/FortySevenEffects/arduino_midi_library
 * Cleaning and organizing the code, it's a flat file.
 * Make music and more technologies de la fête
 
+* (done) Add an expressive sensor interface able to send continuous 'CC' data in order to control envelopes
+* (done) Hardware - Add a CV clock out and modifiy the midi input to adopt a 1/8" stereo input (in line with a modular system) (Adding opto isolators + diodes for protection of the ESP32
+* (done) Adopt a more standard 10 pin modular power connection (adding a voltage regulator to obtain our 5v from the rack)
 * (done) Save the sequences for further recall and retrieval (possibly other selectors on the tdlf server interface)
 * (done) Add user feedback when sequences are loaded or saved
 * (done) On the tdlf server, show the number of clients connected.
