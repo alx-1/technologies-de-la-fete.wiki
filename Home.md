@@ -2,31 +2,30 @@
 
 _Faire ensemble est mieux_
 
-## LF : Beta testers, send me a message and I'll send you a unit.
+## LF : Beta testers for the CV Clock Out
 
 Based on the ESP32 Ableton Link port by Mathias Bredholt https://github.com/mathiasbredholt/link-esp
-
-LEDS driver from https://github.com/leonyuhanov/ESP32APA102Driver (thank you!)
 
 ## Connecting the "Technologies de la fête" to your wireless network : 
 1. Get [ESP-Touch](https://www.espressif.com/en/products/software/esp-touch/resources) for Android or iOS 
 2. Connect your phone to your network, turn on the tdlf, open the app and enter the SSID password [ESPTOUCH SCREEN](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/ESPTOUCH.PNG) (press confirm)
 3. Restart the tdlf, a 'Link!' message will appear briefly along with the IP address during the boot sequence when connected 
 
-
 ## Server : 
-Ableton Link enabled ESP32 midi clock and midi data server that connects to your modular or midi instruments. As stand-alone can act as an Ableton Link midi clock start/stop module.
-
-3 CV Outputs ! Hardware works, code needs to be implemented. Help more than welcome! 
+* Ableton Link enabled ESP32 midi clock and midi data server that connects to your modular or midi instruments. 
+* As stand-alone can act as an Ableton Link midi clock start/stop module. 
+* Sends midi note info, and CC messages (saves and recalls sequences) as well as midi clock, BPM and step indicator. TRS format.
+* 3 CV Outputs ! CV Trigger works, CV Clock Out seems to work, need someone with a CV sequencer module to help test it. 
  
-Sends midi note info, and CC messages (saves and recalls sequences) as well as midi clock, BPM and step indicator. TRS format.
 
 <img src="https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_server_CV.JPG" width="500">
 Now with CV out 
 <img src="https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_ecosysteme.JPG" width="500">
 
 ## Client : 
-Ableton Link enabled ESP32 modular sequencer that sends midi data to the server. 16 steps, up to 4 bars, choose midi note, bar, channel, note duration, mute and reset. Hold the pad to select the corresponding function.
+* Ableton Link enabled ESP32 modular sequencer that sends midi data to the server. 16 steps, up to 4 bars, choose midi note, bar, channel, note duration, mute and reset. Hold the pad to select the corresponding function.
+
+LEDS driver from https://github.com/leonyuhanov/ESP32APA102Driver (thank you!)
 
 [Short video demo ](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/link_tdlf_client.mp4)
 [Playing together](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/link_tdlf_demo.mp4)
@@ -43,7 +42,6 @@ Press and hold to select different functions : note number, bar length, midi cha
 ### TODO : 
 
 * Update esp-idf to version 4.3.1 and Link 3.0.3
-* Add the code to send out Gates and triggers to the CV outputs
 * Add a send of the mtmss[] array to a node-AbletonLink server 
 * Establish a connection between the node-AbletonLink server and Freeliner (for a video mapping of the sequences)
 * Export the mtmss[] array to a webpage for safekeeping
@@ -51,6 +49,7 @@ Press and hold to select different functions : note number, bar length, midi cha
 * Cleaning and organizing the code, it's a flat file.
 * Make music and more technologies de la fête
 
+* (done) Add the code to send out Gates and triggers to the CV outputs
 * (done) Add an expressive sensor interface able to send continuous 'CC' data in order to control envelopes
 * (done) Hardware - Add a CV clock out and modifiy the midi input to adopt a 1/8" stereo input (in line with a modular system) (Adding opto isolators + diodes for protection of the ESP32
 * (done) Adopt a more standard 10 pin modular power connection (adding a voltage regulator to obtain our 5v from the rack)
