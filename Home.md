@@ -51,7 +51,7 @@ Press and hold to select different functions : note number, bar length, midi cha
 
 * (done) Add the code to send out Gates and triggers to the CV outputs
 * (done) Add an expressive sensor interface able to send continuous 'CC' data in order to control envelopes
-* (done) Hardware - Add a CV clock out and modifiy the midi input to adopt a 1/8" stereo input (in line with a modular system) (Adding opto isolators + diodes for protection of the ESP32
+* (done) Hardware - Add a CV clock out and modify the midi input to adopt a 1/8" stereo input (in line with a modular system) (Adding opto isolators + diodes for protection of the ESP32
 * (done) Adopt a more standard 10 pin modular power connection (adding a voltage regulator to obtain our 5v from the rack)
 * (done) Save the sequences for further recall and retrieval (possibly other selectors on the tdlf server interface)
 * (done) Add user feedback when sequences are loaded or saved
