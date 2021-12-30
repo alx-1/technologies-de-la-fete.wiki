@@ -6,13 +6,6 @@ _Faire ensemble est mieux_
 
 Based on the ESP32 Ableton Link port by Mathias Bredholt https://github.com/mathiasbredholt/link-esp
 
-## Connecting the "Technologies de la fête" to your wireless network : 
-0. Make sure your network is 2.4G, the ESP32 WiFI will not connect to a 5G network
-1. Get [ESP-Touch](https://www.espressif.com/en/products/software/esp-touch/resources) for Android or iOS 
-2. Connect your phone to your network, turn on the tdlf, open the app and enter the SSID password [ESPTOUCH SCREEN](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/ESPTOUCH.PNG) (press confirm)
-3. Restart the tdlf, a 'Link!' message will appear briefly along with the IP address during the boot sequence when connected 
-4. Tip : you can connect the tdlf to the Arduino serial monitor (baud rate 115200) to get serial messages
-
 ## Server : 
 * Ableton Link enabled ESP32 midi clock and midi data server that connects to your modular or midi instruments. 
 * As stand-alone can act as an Ableton Link midi clock start/stop module. 
@@ -22,7 +15,7 @@ Based on the ESP32 Ableton Link port by Mathias Bredholt https://github.com/math
 <img src="https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_basic_op.png" width="500">
 
 <img src="https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_server_CV.JPG" width="500">
-Now with CV out 
+
 <img src="https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_ecosysteme.JPG" width="500">
 
 ## Client : 
@@ -39,6 +32,13 @@ Press and hold to select different functions : note number, bar length, midi cha
 # Node Ableton Link Sequencer![link_tdlf_client_assembled](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/link_tdlf_client_assembly.png)
 
 # Node Ableton Link Javascript client to join the jam with phones [![Node Ableton Link Javascript client to join the jam with phones](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_js_client.png)](https://youtu.be/1P0QprrkzFk)
+
+## Connecting the "Technologies de la fête" to your wireless network : 
+0. Make sure your network is 2.4G, the ESP32 WiFI will not connect to a 5G network (D-Link works, Google nest doesn't)
+1. Get [ESP-Touch](https://www.espressif.com/en/products/software/esp-touch/resources) for Android or iOS 
+2. Connect your phone to your network, turn on the tdlf, open the app and enter the SSID password [ESPTOUCH SCREEN](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/ESPTOUCH.PNG) (press confirm)
+3. Restart the tdlf, a 'Link!' message will appear briefly along with the IP address during the boot sequence when connected 
+4. Tip : you can connect the tdlf to the Arduino serial monitor (baud rate 115200) to get serial messages
 
 
 
