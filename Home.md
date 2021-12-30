@@ -19,7 +19,7 @@ Sensor input configuration :
 
 
 
-[Client info](https://github.com/alx-1/technologies-de-la-fete/wiki/Client) 
+[Hardware Client info](https://github.com/alx-1/technologies-de-la-fete/wiki/Hardware%20Client) 
 
 # Node Ableton Link Javascript client to join the jam with phones [![Node Ableton Link Javascript client to join the jam with phones](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_js_client.png)](https://youtu.be/1P0QprrkzFk)
 
