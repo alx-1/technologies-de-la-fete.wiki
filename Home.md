@@ -1,10 +1,6 @@
-# Technologies de la fête 
-
-_Faire ensemble est mieux_
+# Technologies de la fête _Faire ensemble est mieux_
 
 ## LF : Beta testers for the CV Clock Out
-
-Based on the ESP32 Ableton Link port by Mathias Bredholt https://github.com/mathiasbredholt/link-esp
 
 ## Server : 
 * Ableton Link enabled ESP32 midi clock and midi data server that connects to your modular or midi instruments. 
@@ -18,10 +14,11 @@ Based on the ESP32 Ableton Link port by Mathias Bredholt https://github.com/math
 
 <img src="https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_ecosysteme.JPG" width="500">
 
+<img src="https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_sensor_op.png" width="500">
+
+
 ## Client : 
 * Ableton Link enabled ESP32 modular sequencer that sends midi data to the server. 16 steps, up to 4 bars, choose midi note, bar, channel, note duration, mute and reset. Hold the pad to select the corresponding function.
-
-LEDS driver from https://github.com/leonyuhanov/ESP32APA102Driver (thank you!)
 
 [Short video demo ](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/link_tdlf_client.mp4)
 [Playing together](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/link_tdlf_demo.mp4)
@@ -72,6 +69,11 @@ Press and hold to select different functions : note number, bar length, midi cha
 * (done) Review of options routine, it makes sequencers lose a step.
 * (done) Better integration of the LEDs, currently off a step 
 * (done) LED[0] flickers, LEDs 4 and 5 linked. 
+
+The tdlf are based on the ESP32 Ableton Link port by Mathias Bredholt https://github.com/mathiasbredholt/link-esp
+
+LEDS driver from https://github.com/leonyuhanov/ESP32APA102Driver (thank you!)
+
 
 
 
