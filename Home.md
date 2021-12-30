@@ -2,8 +2,7 @@
 
 ## LF : Beta testers for the CV Clock Out
 
-## Server : 
-* Ableton Link enabled ESP32 midi clock and midi data server that connects to your modular or midi instruments. 
+* Ableton Link enabled ESP32 midi clock and midi data module that connects to your modular or midi instruments. 
 * As stand-alone can act as an Ableton Link midi clock start/stop module. 
 * Sends midi note info, and CC messages (saves and recalls sequences) as well as midi clock, BPM and step indicator. TRS format.
 * 3 CV Outputs ! CV Trigger works, CV Clock Out seems to work, need someone with a CV sequencer module to help test it. 
