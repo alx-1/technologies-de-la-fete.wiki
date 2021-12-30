@@ -19,9 +19,9 @@ Sensor input configuration :
 
 
 
-[Hardware Client info](https://github.com/alx-1/technologies-de-la-fete/wiki/Hardware%20Client) 
+## [Hardware Client Info](https://github.com/alx-1/technologies-de-la-fete/wiki/Hardware%20Client) 
+## [Node Client Info](https://github.com/alx-1/technologies-de-la-fete/wiki/Node%20Client) 
 
-# Node Ableton Link Javascript client to join the jam with phones [![Node Ableton Link Javascript client to join the jam with phones](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_js_client.png)](https://youtu.be/1P0QprrkzFk)
 
 ## Connecting the "Technologies de la fête" to your wireless network : 
 0. Make sure your network is 2.4G, the ESP32 WiFI will not connect to a 5G network (D-Link works, Google nest doesn't)
