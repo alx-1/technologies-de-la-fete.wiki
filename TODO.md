@@ -1,6 +1,3 @@
-
-### TODO : 
-
 * Update esp-idf to version 4.3.1 and Link 3.0.3
 * Add a send of the mtmss[] array to a node-AbletonLink server 
 * Establish a connection between the node-AbletonLink server and Freeliner (for a video mapping of the sequences)
