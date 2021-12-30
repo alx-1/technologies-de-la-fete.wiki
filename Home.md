@@ -1,4 +1,4 @@
-# Technologies de la fête   ### _Faire ensemble est mieux_
+# Technologies de la fête -- _Faire ensemble est mieux_
 
 ## LF : Beta testers for the CV Clock Out
 
