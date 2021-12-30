@@ -10,13 +10,14 @@
  
 Basic operation :   
 <img src="https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_basic_op.png" width="500">
-
 <img src="https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_server_CV.JPG" width="500">
 
-<img src="https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_ecosysteme.JPG" width="500">
+
 
 Sensor input configuration :   
 <img src="https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_sensor_op.png" width="500">
+<img src="https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_ecosysteme.JPG" width="500">
+
 
 
 ## Client : 
