@@ -6,10 +6,11 @@
 4. Tip : You can connect the tdlf to the Arduino serial monitor (baud rate 115200) to help troubleshoot with serial messages
 5. Tip : You can turn an ESP32 into a WiFI Access Point "Arduino > Examples > WiFI > WiFIAccessPoint"
 
-<img src="https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_ESP32_WIFI_AP.png" width="300">
-![Success!](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_ESP32_WiFI_access_point.jpeg)
+<img src="https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_ESP32_WIFI_AP.png" width="400">
+<img src="https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_ESP32_WiFI_access_point.jpeg" width="400">
+<img src="https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_wifi_mydlink.jpeg" width="400">
 
-![My trusted 2.4 Ghz access point](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_wifi_mydlink.jpeg)
+
 
 
 
