@@ -25,7 +25,7 @@ Sensor input configuration :
 ## [TODO](https://github.com/alx-1/technologies-de-la-fete/wiki/TODO) 
 
 
-The tdlf are based on the ESP32 Ableton Link port by Mathias Bredholt https://github.com/mathiasbredholt/link-esp
+The tdlf are based on the ESP32 Ableton Link port by Mathias Bredholt
 
 LEDS driver from https://github.com/leonyuhanov/ESP32APA102Driver (thank you!)
 
