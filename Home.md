@@ -22,10 +22,11 @@ Sensor input configuration :
 ## [Hardware Client Info](https://github.com/alx-1/technologies-de-la-fete/wiki/Hardware%20Client) 
 ## [Node Client Info](https://github.com/alx-1/technologies-de-la-fete/wiki/Node%20Client)
 ## [WiFI Configuration](https://github.com/alx-1/technologies-de-la-fete/wiki/WiFI)
+## [Setting up the development environment](https://github.com/alx-1/technologies-de-la-fete/wiki/Dev)
 ## [TODO](https://github.com/alx-1/technologies-de-la-fete/wiki/TODO) 
 
 
-The tdlf are based on the ESP32 Ableton Link port by Mathias Bredholt
+The tdlf are based on the ESP32 Ableton Link port by Mathias Bredholt (thank you!)
 
 LEDS driver from https://github.com/leonyuhanov/ESP32APA102Driver (thank you!)
 
