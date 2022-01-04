@@ -8,4 +8,6 @@
 ![TarableSSD1306](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_dev_tarableSSD1306.png)
 ![Tick clock](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_dev_tick.png)
 ![ESP32 Frequency](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/tdlf_dev_ESP32.png)
-5. Make music 
+5. Compile and upload the code : 'idf.py -p /dev/cu.SLAB_USBtoUART flash monitor' 
+6. You need to press the reset button at the back of the ESP32 for the upload to work
+7. Make music 
