@@ -1,5 +1,5 @@
 ## Connecting the "Technologies de la fête" to your wireless network : 
-0. Make sure your network is 2.4GHz, the ESP32 WiFI will not connect to a '5G' network (D-Link model DIR-605L works, Google Nest doesn't)
+0. Make sure your router is 2.4GHz, the ESP32 WiFI will not connect to a '5G' network (D-Link model DIR-605L works, Google Nest doesn't)
 1. Get [ESP-Touch](https://www.espressif.com/en/products/software/esp-touch/resources) for Android or iOS 
 2. Connect your phone to your network, turn on the tdlf, open the app and enter the SSID password [ESPTOUCH SCREEN](https://github.com/alx-1/technologies-de-la-fete/blob/master/images/ESPTOUCH.PNG) (press confirm)
 3. Restart the tdlf, a 'Link!' message will appear briefly along with the IP address during the boot sequence when connected 
