@@ -1,4 +1,3 @@
-* Test the CV Pitch output from a sensor input
 * Test the CV Clock out
 * Establish a connection between the node-AbletonLink server and Freeliner (for a video mapping of the sequences)
 * Add a send of the mtmss[] array to a node-AbletonLink server 
@@ -7,6 +6,7 @@
 * Cleaning and organizing the code, it's a flat file.
 * Make music and more technologies de la fête
 
+* (done) Test the CV Pitch output from a sensor input
 * (done) Update ESP-IDF to version 4.3.2 and Link 3.0.3
 * (done) Add the code to send out Gates and triggers to the CV outputs
 * (done) Add an expressive sensor interface able to send continuous 'CC' data in order to control envelopes
