@@ -5,6 +5,8 @@
 * Cleaning and organizing the code, it's a flat file.
 * Make music and more technologies de la fête
 
+* (done) Add mDNS service
+* (done) Receives OSC midi messages from sensor
 * (done) Test the CV Clock out
 * (done) Test the CV Pitch output from a sensor input
 * (done) Update ESP-IDF to version 4.3.2 and Link 3.0.3
