@@ -1,4 +1,4 @@
-* Correctly implement the debug mode
+* Correctly implement the random mode
 * Find out how to send an entire sequence from the server to another application for a connection between tdlf server and Freeliner (for a video mapping of the sequences)
 * Move the config part to a .h file
 * Move all wifi events to a separate file
