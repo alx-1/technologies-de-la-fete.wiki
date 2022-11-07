@@ -1,4 +1,8 @@
-* Establish a connection between the node-AbletonLink server and Freeliner (for a video mapping of the sequences)
+* Find out how to send an entire sequence from the server to another application for a connection between tdlf server and Freeliner (for a video mapping of the sequences)
+* Move the config part to a .h file
+* Move all wifi events to a separate file
+* Switch to an event-based system for the touch buttons
+* Send the clock and BPM as messages through UDP
 * Add a send of the mtmss[] array to a node-AbletonLink server 
 * Export the mtmss[] array to a webpage for safekeeping
 * Consider using the Arduino midi library -> https://github.com/FortySevenEffects/arduino_midi_library
