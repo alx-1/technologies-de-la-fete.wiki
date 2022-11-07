@@ -9,7 +9,7 @@
 * Make music and more technologies de la fête
 
 * (doing) Move the config part to a .h file, actually split the code in : midi and link, wifi cfg, sockets, etc.
-* (done) Move all wifi events to a separate file
+* (done) Move all wifi cfg events to a separate file
 * (done) Add mDNS service
 * (done) Receives OSC midi messages from sensor
 * (done) Test the CV Clock out
