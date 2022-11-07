@@ -1,7 +1,5 @@
 * Correctly implement the random mode
 * Find out how to send an entire sequence from the server to another application for a connection between tdlf server and Freeliner (for a video mapping of the sequences)
-* Move the config part to a .h file
-* Move all wifi events to a separate file
 * Switch to an event-based system for the touch buttons
 * Send the clock and BPM as messages through UDP
 * Add a send of the mtmss[] array to a node-AbletonLink server 
@@ -10,6 +8,8 @@
 * Cleaning and organizing the code, it's a flat file.
 * Make music and more technologies de la fête
 
+* (doing) Move the config part to a .h file, actually split the code in : midi and link, wifi cfg, sockets, etc.
+* (done) Move all wifi events to a separate file
 * (done) Add mDNS service
 * (done) Receives OSC midi messages from sensor
 * (done) Test the CV Clock out
